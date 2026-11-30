@@ -59,6 +59,8 @@ hermes model
 
 저는 ChatGPT를 구독하고 있어서 제 계정에서 사용할 수 있는 최신 GPT를 선택했습니다. 구독 계정으로 연결하려면 제공자 목록에서 `ChatGPT or Codex Subscription`을 고르고, 화면의 안내에 따라 로그인합니다.[^providers]
 
+GPT가 필수는 아니며, Claude나 Gemini를 연결하는 방법은 [1편의 모델 선택 부분](/posts/hermes-on-an-unused-m1-macbook/#주요-모델로-gpt를-선택한-이유)에서 소개했습니다.
+
 새 모델이 나오면 Hermes에 모델을 바꿔 달라고 요청해서, 제 계정에서 사용할 수 있는 모델로 바꿔 쓰고 있습니다.
 
 설정을 마친 뒤에는 다음 명령으로 선택한 제공자와 모델을 확인합니다.
