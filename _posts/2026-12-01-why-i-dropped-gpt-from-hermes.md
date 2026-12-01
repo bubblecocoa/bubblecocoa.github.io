@@ -17,7 +17,6 @@ description: "작업을 끝내지 않고 멈추는 에이전트를 겪은 뒤, O
 여러 작업을 병렬로 맡기거나 큰 작업을 맡길수록 영향이 컸습니다. 판단을 묻느라 멈추거나 목표를 다 끝내지 않고 종료하면, 제가 바로 확인하기 전까지 작업은 다시 시작되지 않습니다. 같은 요청을 몇 번씩 다시 입력하다 보니 시간이 들고 피로도 쌓였습니다.
 
 ![병렬로 맡긴 에이전트 작업 중 일부가 멈춰 사람의 확인을 기다리는 모습을 표현한 AI 생성 이미지](/assets/img/hermes-model-switch/stalled-parallel-tasks.webp)
-<p class="image-caption">AI 생성 이미지 · 실제 화면이 아닌 예시</p>
 
 처음에는 Hermes의 문제라고 생각했습니다. 그런데 [Codex CLI](https://learn.chatgpt.com/ko-KR/docs/codex/cli){: target="_blank" rel="noopener noreferrer" }에서 직접 써보니 같은 현상이 나타났습니다. 모델 쪽을 찾아보다가, OpenAI가 GPT-6.2를 발표하며 공개한 시스템 카드에서 관련된 평가를 발견했습니다.
 

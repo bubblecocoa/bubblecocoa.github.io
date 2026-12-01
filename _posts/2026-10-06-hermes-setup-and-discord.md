@@ -89,7 +89,6 @@ Discord 연결과 Gateway 설정은 여기서 Hermes에 맡겼습니다. 원하�
 아래 4단계부터는 Hermes에 맡긴 설정의 내용과 역할을 정리했습니다. 직접 구성할 때 쓸 수 있는 명령어도 함께 남겼습니다. 계정 로그인이나 봇 초대 승인처럼 직접 확인해야 하는 단계는 Hermes의 안내에 따라 진행합니다.
 
 ![스마트폰의 대화창으로 맥북에 요청을 보내는 모습을 표현한 AI 생성 이미지](/assets/img/hermes-setup/part2-editorial.webp)
-<p class="image-caption">AI 생성 이미지</p>
 
 <details class="setup-details" markdown="1">
 <summary>Discord 연결 세부 설정 보기 · 4~7단계</summary>

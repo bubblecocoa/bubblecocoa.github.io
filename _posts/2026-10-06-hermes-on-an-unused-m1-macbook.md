@@ -71,7 +71,6 @@ Discord에서 요청을 받으려면 Hermes Gateway가 계속 실행되어 있�
 제 맥북은 화면이 꺼져도 본체와 로그인 세션은 유지하도록 설정했습니다. 화면까지 계속 켜둘 필요는 없지만, 작업을 처리할 맥북은 깨어 있어야 합니다.
 
 ![맥북에서 실행되는 작업을 스마트폰으로 요청하는 모습을 표현한 AI 생성 이미지](/assets/img/hermes-setup/part1-editorial.webp)
-<p class="image-caption">AI 생성 이미지</p>
 
 ## Linux나 Windows 대신 맥북을 쓴 이유
 
